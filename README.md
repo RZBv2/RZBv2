@@ -31,7 +31,7 @@ CS & Engineering student at North Bengal International University (7th semester)
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:22D3EE,100:0EA5E9&height=3&section=header" width="100%"/>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RZBv2&show_icons=true&theme=dark&hide_border=true&count_private=true&cache_seconds=86400" alt="RZBv2's GitHub Stats" />
+ 
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=RZBv2&theme=dark&hide_border=true&cache_seconds=86400" alt="RZBv2's GitHub Streak" />
 </div>
 
