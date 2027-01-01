@@ -16,7 +16,7 @@
 
 ## 🚀 About
 
-CS & Engineering student at North Bengal International University (7th semester), building on a Diploma in Computer Technology. Focused on Python, C, and C++, with data analysis (NumPy/Pandas) and clean, well-structured applications.
+CS & Engineering student at North Bengal International University (8th semester), building on a Diploma in Computer Technology. Focused on Python, C, and C++, with data analysis (NumPy/Pandas) and clean, well-structured applications.
 
 - 🌱 Learning cybersecurity & ethical hacking
 - 👯 Open to Python/C++ open-source collaboration
